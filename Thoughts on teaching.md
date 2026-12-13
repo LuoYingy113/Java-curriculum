@@ -1,0 +1,6 @@
+## Class 1:
+The first session focused on installing the Java compiler and the visual programming tool Eclipse, as well as learning how to create projects and classes. This process took nearly 40 minutes—largely due to compatibility issues between various operating systems and software versions—though this was within the expected range. The session concluded with a brief introduction to the "driving function" (main method) and integer variables.
+The students in this cohort span a wide age range, from elementary to high school, which has led to varying paces of comprehension. Moving forward, it may be necessary to allocate more time for independent study and one-on-one guidance, rather than relying solely on synchronous, group-based instruction.
+## Class 2:
+We reviewed the material from the first session and introduced the `for` loop.
+As this hadn't been explicitly emphasized previously, many students were not yet in the habit of adding semicolons to the end of each statement, nor did they fully grasp that variables must be declared before they can be used. While the older students were generally able to complete the exercises independently—aside from occasional syntax errors—the younger students clearly require additional foundational support, particularly regarding basic mathematics and general computer literacy.
