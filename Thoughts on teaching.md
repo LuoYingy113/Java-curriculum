@@ -4,3 +4,5 @@ The students in this cohort span a wide age range, from elementary to high schoo
 ## Class 2:
 We reviewed the material from the first session and introduced the `for` loop.
 As this hadn't been explicitly emphasized previously, many students were not yet in the habit of adding semicolons to the end of each statement, nor did they fully grasp that variables must be declared before they can be used. While the older students were generally able to complete the exercises independently—aside from occasional syntax errors—the younger students clearly require additional foundational support, particularly regarding basic mathematics and general computer literacy.
+## Class 3:
+This lesson covered `if` statements. I incorporated Scratch as a visual aid to help with conceptual understanding, and it worked very well. I also noticed an interesting phenomenon: many students who struggle with basic computer operations—such as typing or launching software—are nonetheless able to quickly grasp the meaning and usage of Java statements. This suggests that a programming language may, in fact, be more akin to a language in the traditional sense, rather than merely a computer tool.
